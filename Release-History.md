@@ -8,4 +8,4 @@
 
 ## Features
  - Now "unlisted" status has been added to content. Only users with the url will be able to find the content. It will not show up in any public listing on the website.
- - A bug icon has been added to the top right of the website. Clicking the button will launch a new tab that takes you directly to our gitub support page to create an issue. Please use this if you find any bugs.
+ - A bug icon has been added to the top left of the website. Clicking the button will launch a new tab that takes you directly to our github support page to create an issue. Please use this if you find any bugs.
