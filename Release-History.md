@@ -1,11 +1,50 @@
+## v1.2.0
+### Enhanced Content Editor
+Daology's completely redesigned content editor is now available for use! It's significantly closer to the long-term vision that we have for a tool that makes drafting and publishing on Daology fit the needs of our content creators.
+
+We've made sure that the output from the editor matches with the rendered content that you'll see displayed on your article and proposals. How it looks in the editor preview is how it will look everywhere else (and if you see something that doesn't match, we want to know about it!)
+
+We're in the process of creating a set of support articles that cover all of the new functionality and syntax that you have access to, but until we get a chance to release those in the next few days, you'll find links to content samples that we modeled the new functionality after.
+
+* Unsaved content is now auto-saved (locally) every ten-seconds. We're using your browser's localStorage database to keep these records which means that these "draft" changes are only available on a single machine.
+
+* In-editor and full-screen previews are now available, as well as a "just let me focus on my content" full-screen editor view. 
+
+* Support for [Github-flavored Markdown](https://help.github.com/articles/github-flavored-markdown/), including tables with left-, center-, and right-aligned content.
+
+* TeX math rendering using the Khan Academy's awesome KaTeX library for inline and block display of equations ([currently supported commands](https://github.com/Khan/KaTeX/wiki/Function-Support-in-KaTeX)). To insert a block-level equation (centered on its own line), start and end your TeX code with `$$`. For an inline equation (where it is typeset within a block of text), start and end your TeX code with `$`.
+
+* Improved [list nesting](https://gist.githubusercontent.com/brossi/7c01f9d683b9b738871a/raw/2dc34f6a18b4d2fceb4a0ad7d2494de15c3bfced/list-syntax.md). We think we've caught most of the edge cases. 
+
+* Auto-linking. Daology will automatically attempt to convert text links that it finds in your content into hyperlinks. You're welcome to use the "standard" markdown syntax (`[text-to-display](https://url)`) when you want to turn a word or phrase into a hyperlink, too!
+
+* Footnotes ([example syntax](https://gist.githubusercontent.com/brossi/30fbb2a61629b81b063f/raw/6545342d7812267097caae57352848019f2d20ef/footnotes.md)).
+
+* Automatic syntax highlighting for `<code>` blocks (for most programming languages).
+
+> **Known Issue**: The scrollbar on the full-screen editor when preview is misbehaving and does not appear to work. We're actively working to squash this bug but in the meantime you can use a mouse scroll wheel to scroll the content preview.
+
+### Updates
+* Lighter background color now in use on the site.
+
+* As a content creator, you now have the ability to filter your content by the "unlisted" status from the your profile page.
+
+### Bug Fixes
+* Corrected a style that was causing some of the profile page content to be hidden on Firefox.
+
+---
 ## v1.1.0
 
-## Fixes
- - Fixed numerous styling issues (larger hover areas on icon elements, ToC showing up in places it shouldn't, organization card cutting off logos that aren't a sphere, and more)
- - Fixed "raw" button only showing up in certain cases. Now it is always visible on content pages.
- - Spaces in tags will be converted to hypens. tags longer than 64 characters will be truncated. Max number of tags for content is 8
- - Account confirmation has been fixed. if you did not activate your account before you will need to do so now. There is one limitation applied to accounts that do not confirm their email. Unconfirmed accounts can only create private content. Once the account is confirmed they can make their content public. When you visit your profile a message will pop up near the top if your account is not confirmed.
+### Features
+* Now "unlisted" status has been added to content. Only users with the url will be able to find the content. It will not show up in any public listing on the website.
 
-## Features
- - Now "unlisted" status has been added to content. Only users with the url will be able to find the content. It will not show up in any public listing on the website.
- - A bug icon has been added to the top left of the website. Clicking the button will launch a new tab that takes you directly to our github support page to create an issue. Please use this if you find any bugs.
+* A bug icon has been added to the top left of the website. Clicking the button will launch a new tab that takes you directly to our Github support page to create an issue. Please use this if you find any bugs.
+
+### Bug Fixes
+* Fixed numerous styling issues (larger hover areas on icon elements, ToC showing up in places it shouldn't, organization card cutting off logos that aren't a sphere, and more).
+
+* Fixed "raw" button only showing up in certain cases. Now it is always visible on content pages.
+
+* Spaces in tags will be converted to hyphens. tags longer than 64 characters will be truncated. Max number of tags for content is eight.
+
+* Account confirmation has been fixed. if you did not activate your account before you will need to do so now. There is one limitation applied to accounts that do not confirm their email. Unconfirmed accounts can only create private content. Once the account is confirmed they can make their content public. When you visit your profile a message will pop up near the top if your account is not confirmed.
