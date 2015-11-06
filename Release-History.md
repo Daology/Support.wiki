@@ -1,3 +1,14 @@
+## v1.2.1
+### Updates
+
+* An "Unlisted" indicator message has been added to content with that status, similar to how "Draft" content is called out.
+
+### Bug Fixes
+
+* Text with two or more `$` in them (for example, "...between $160 and $170 per week...") will no longer incorrectly be considered part of an inline math expression. TeX expressions now start and end with `$$` for inline equations and `$$$` for block display.
+
+* The "Report Bug" icon only appears when signed in.
+
 ## v1.2.0
 ### Enhanced Content Editor
 Daology's completely redesigned content editor is now available for use! It's significantly closer to the long-term vision that we have for a tool that makes drafting and publishing on Daology fit the needs of our content creators.
