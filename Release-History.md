@@ -12,7 +12,7 @@ We're in the process of creating a set of support articles that cover all of the
 
 * Support for [Github-flavored Markdown](https://help.github.com/articles/github-flavored-markdown/), including tables with left-, center-, and right-aligned content.
 
-* TeX math rendering using the Khan Academy's awesome KaTeX library for inline and block display of equations ([currently supported commands](https://github.com/Khan/KaTeX/wiki/Function-Support-in-KaTeX)). To insert a block-level equation (centered on its own line), start and end your TeX code with `$$`. For an inline equation (where it is typeset within a block of text), start and end your TeX code with `$`.
+* TeX math rendering using the Khan Academy's awesome KaTeX library for inline and block display of equations ([currently supported commands](https://github.com/Khan/KaTeX/wiki/Function-Support-in-KaTeX)). To insert a block-level equation (centered on its own line), start and end your TeX code with `$$$`. For an inline equation (where it is typeset within a block of text), start and end your TeX code with `$$`.
 
 * Improved [list nesting](https://gist.githubusercontent.com/brossi/7c01f9d683b9b738871a/raw/2dc34f6a18b4d2fceb4a0ad7d2494de15c3bfced/list-syntax.md). We think we've caught most of the edge cases. 
 
