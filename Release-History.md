@@ -5,7 +5,7 @@
 
 ### Bug Fixes
 
-* Text with two or more `$` in them (for example, "...between $160 and $170 per week...") will no longer incorrectly be considered part of an inline math expression. TeX expressions now start and end with `$$` for inline equations and `$$$` for block display.
+* Text with two or more `$` in them ("_...between $160 and $170 per week..._") will no longer incorrectly be considered part of an inline math expression. TeX expressions now start and end with `$$` for inline equations and `$$$` for block display.
 
 * The "Report Bug" icon only appears when signed in.
 
