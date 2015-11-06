@@ -9,6 +9,7 @@
 
 * The "Report Bug" icon only appears when signed in.
 
+---
 ## v1.2.0
 ### Enhanced Content Editor
 Daology's completely redesigned content editor is now available for use! It's significantly closer to the long-term vision that we have for a tool that makes drafting and publishing on Daology fit the needs of our content creators.
