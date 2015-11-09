@@ -1,3 +1,15 @@
+## v1.2.2
+### Bug Fixes
+
+* Corrected an issue with short URLs for articles and proposals where the content ID hash weren't resolving.
+
+* Added a MIME type of "text/plain" to a proposal's raw display.
+
+* Enabled `https` for proposal watermark links.
+
+* Minor style cleanup on the organization and profile cards.
+
+---
 ## v1.2.1
 ### Updates
 
