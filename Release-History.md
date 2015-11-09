@@ -1,3 +1,7 @@
+## v1.2.3
+### Updates
+ * fixed proposal watermark not using https on user URL
+
 ## v1.2.2
 ### Bug Fixes
 
