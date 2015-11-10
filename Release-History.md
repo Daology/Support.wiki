@@ -1,6 +1,7 @@
 ## v1.2.3
-### Updates
- * fixed proposal watermark not using https on user URL
+### Bug Fix
+
+ * Proposal watermark not using `https` on profile URL.
 
 ## v1.2.2
 ### Bug Fixes
