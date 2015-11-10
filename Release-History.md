@@ -3,6 +3,7 @@
 
  * Proposal watermark not using `https` on profile URL.
 
+---
 ## v1.2.2
 ### Bug Fixes
 
