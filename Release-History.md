@@ -1,3 +1,15 @@
+## v1.2.4
+### Updates
+
+ * **Daology registration is now open to everyone!** Our preview period has ended and we'd like to thank everyone who participated. Lots of feedback was provided and a lot of the improvements made to the platform over the past few weeks can be tied directly to those suggestions.
+
+### Bug Fixes
+
+ *  Corrected an issue with form validation that caused some of the fields to be cleared incorrectly.
+
+ * As you'd expect, a title is now required before you save an article or a proposal
+
+---
 ## v1.2.3
 ### Bug Fix
 
