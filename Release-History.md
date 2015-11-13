@@ -7,7 +7,7 @@
 
  *  Corrected an issue with form validation that caused some of the fields to be cleared incorrectly.
 
- * As you'd expect, a title is now required before you save an article or a proposal
+ * As you'd expect, a title is now required before you save an article or a proposal.
 
 ---
 ## v1.2.3
