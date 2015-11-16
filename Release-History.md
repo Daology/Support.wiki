@@ -1,7 +1,7 @@
 ## v1.2.5
 ### Bug Fixes
 
- * The software regression introduced in the v1.2.4 patch that caused the error while saving a asset proposal has been remedied. You will now be able to correctly introduce proposals that are tied to organizations' assets.
+ * The software regression introduced in the v1.2.4 patch that caused the error while saving an asset proposal has been remedied. You will now be able to correctly introduce proposals that are tied to organizations' assets.
 
  * Miscellaneous UI fixes to correct visual issues that were noticed during testing.
 
