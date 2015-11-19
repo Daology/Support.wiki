@@ -1,3 +1,19 @@
+## v1.2.6
+## Updates
+
+ * Like `draft` and `unlisted` content, `private` content will now display a message at the top visible to the viewer (in this case, only the creator).
+
+## Bug Fixes
+
+ * Safari users should now be able to select an asset when creating a proposal.
+
+ * Images included in articles or proposals will no longer break the layout when viewed on mobile devices.
+
+ * When viewing markdown content in the full-screen preview, the scroll bar will now be grab-able with the mouse (scroll wheel behavior is unchanged). 
+
+ * Previously, the markdown editor was a bit pushy, and was stealing focus when the create or edit page was loaded. This was problematic on mobile devices because it would set focus in such a way that the title of the page was no longer visible. The auto-focus behavior has been changed to improve the experience.
+
+---
 ## v1.2.5
 ### Bug Fixes
 
