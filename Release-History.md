@@ -1,9 +1,18 @@
+## v1.3.0
+### New Feature: Responses
+You now have the ability to "respond" to articles and proposals! You can respond to an article or proposal that you're reading by clicking the "Respond" button at the top of the page, or while editing your existing content by adding the ID of the item you'd like to respond to.
+
+### Bug Fixes
+
+* Fixed and issue where the sidebar table of contents was not highlighting the section of the content currently being viewed.
+
+---
 ## v1.2.6
-## Updates
+### Updates
 
  * Like `draft` and `unlisted` content, `private` content will now display a message at the top visible to the viewer (in this case, only the creator).
 
-## Bug Fixes
+### Bug Fixes
 
  * Safari users should now be able to select an asset when creating a proposal.
 
