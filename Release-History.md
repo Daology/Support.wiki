@@ -1,5 +1,5 @@
 ## v1.3.0
-### New Feature: Responses
+### Responses
 You now have the ability to "respond" to articles and proposals! You can respond to an article or proposal that you're reading by clicking the "Respond" button at the top of the page, or while editing your existing content by adding the ID of the item you'd like to respond to.
 
 ### Bug Fixes
